@@ -12,10 +12,6 @@ Code and generated candidates accompanying the article of the same title, accept
 Kaggle DRP perovskite solar-cell dataset:
 https://www.kaggle.com/datasets/mirzayasirabdullah07/drp-for-perovskite-solar-cells-dataset
 
-The dataset derives from the drift-diffusion study of Le Corre et al., *Identification of the
-dominant recombination process for perovskite solar cells based on machine learning*,
-Cell Reports Physical Science 2:100346 (2021), doi:10.1016/j.xcrp.2021.100346.
-
 ## Key results (leakage-free protocol)
 
 XGBoost surrogate R² = 0.8661 ± 0.0020 (5-fold). Inverse-design hit-rates at w* = 1.5: 73.7% (90th percentile), 12.6% (99th), 3.4% (Ultra), corresponding to lifts of 8.9×, 25.2×, and ≥34× over random sampling.
